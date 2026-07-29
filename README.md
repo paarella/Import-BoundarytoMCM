@@ -2,6 +2,8 @@
 
 A PowerShell script that bulk-imports IP Range Boundaries into **Microsoft Endpoint Configuration Manager (MECM/SCCM)** from a CSV file and automatically adds them to a specified Boundary Group.
 
+This script was generated with the assistance of AI and was reviewed and verified by Pablo A.
+
 ## Features
 
 - Reads IP range data from a simple CSV file — no extra modules required
